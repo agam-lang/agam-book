@@ -1,0 +1,13 @@
+[book]
+title = "The Agam Programming Language"
+authors = ["The Agam Language Authors"]
+language = "en"
+src = "src"
+
+[output.html]
+default-theme = "ayu"
+preferred-dark-theme = "ayu"
+git-repository-url = "https://github.com/agam-lang/agam-book"
+
+[preprocessor.mermaid]
+command = "mdbook-mermaid"
